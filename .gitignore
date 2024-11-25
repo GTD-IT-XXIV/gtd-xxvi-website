@@ -26,7 +26,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
-.env
 .env.production*
 .env*.local
 *.secrets
@@ -39,10 +38,10 @@ yarn-error.log*
 next-env.d.ts
 
 # editor/IDE
-.vscode
 
 # eslint
 .eslintcache
 
 # docker cache
 /.dockercache
+config.bat
